@@ -226,8 +226,13 @@ html.render #end { padding-top: 22px; padding-bottom: 26px; }
   #end .vr { margin-top: 6px; line-height: 1.25; }
   #end .vr .te { line-height: 1.3; }
 }
+#end .vn { gap: 2px; padding: 8px 12px 9px; white-space: normal; text-align: center; }
+#end .vn .te { font-size: 17px; line-height: 1.35; }
+#end .vn-name { display: flex; align-items: center; justify-content: center; gap: 6px; font: 700 clamp(16px, 4.6vw, 18px)/1.2 var(--f-serif); color: #3B1209; }
+#end .vn-name svg { width: 18px; height: 18px; color: #8A1A12; }
+#end .vn-sub { font: 500 14.5px/1.25 var(--f-serif); color: #6B3A12; }
 #end .vr-short { display: none; }
-@media (max-height: 620px) { #end .vr-full { display: none; } #end .vr-short { display: inline; } }
+@media (max-height: 620px) { #end .vr-full { display: none; } #end .vr-short { display: inline; } #end .vn-sub { display: none; } }
 </style>
 </head>
 <body>
@@ -432,11 +437,9 @@ html.render #end { padding-top: 22px; padding-bottom: 26px; }
 
   <div id="end">
     <div class="live">
-      <a class="btn primary" id="full" href="./vratam.html"><span class="te" lang="te">పూర్తి ఆహ్వాన పత్రిక</span><span>View full invitation</span></a>
+      <a class="btn primary vn" id="venue" href="https://www.google.com/maps/search/?api=1&amp;query=V.T.R.+Grand+A%2FC+Agraharam+Eluru" target="_blank" rel="noopener"><span class="te" lang="te">కళ్యాణ వేదిక &amp; రిసెప్షన్</span><span class="vn-name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span><span class="nw">V.T.R. Grand A/C,</span> <span class="nw">Agraharam, Eluru</span></span></span><span class="vn-sub">Wedding &amp; Reception · Open map ›</span></a>
       <p class="vr"><span class="vr-full"><span class="te" lang="te">శ్రీ సత్యనారాయణ స్వామి వ్రతం</span><b>Sun 20 Dec · 11 AM – 1 PM</b> · <span class="nw">at our home, Kondapur</span></span><span class="vr-short"><b>Satyanarayana Vratam</b> · Sun 20 Dec, 11 AM</span></p>
       <div class="row">
-        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=V.T.R.+Grand+Agraharam+Eluru" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>Venue</a>
         <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=17.4682901%2C78.3708011" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>Home</a>
         <button class="btn" id="share" type="button">
