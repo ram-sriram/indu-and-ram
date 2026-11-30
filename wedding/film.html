@@ -212,6 +212,13 @@ html.render .mv { will-change: auto; }      /* video frames: every frame rasteri
 #end .facts { display: none; text-align: center; }
 #end .facts p { margin: 0 0 .35em; font-size: max(18px, calc(var(--u) * 4.62)); line-height: 1.3; }
 #end .facts b { font-family: var(--f-caps); font-weight: 500; color: var(--gold-hi); letter-spacing: .04em; }
+/* bride side: best compliments close the end card, like the foot of a printed card */
+#end .compl { margin: 10px 0 0; text-align: center; font: italic 400 15.5px/1.35 var(--f-serif); color: var(--sandal); text-wrap: balance; }
+#end .facts .compl { margin: .55em 0 0; font-size: max(15.5px, calc(var(--u) * 3.95)); line-height: 1.35; }
+html[data-side="bride"] #end .row:first-of-type { gap: 8px; }
+html[data-side="bride"] #end .row:first-of-type .btn { gap: 6px; padding-left: 6px; padding-right: 6px; }
+html[data-side="bride"] #end .row:first-of-type > * { flex: 1 1 auto; }
+@media (max-width: 339px) { html[data-side="bride"] #end .row:first-of-type .btn { font-size: 16px; } }
 html.render #bars, html.render #snd, html.render #hint, html.render #taps { display: none !important; }
 html.render #end .live { display: none; }
 html.render #end .facts { display: block; }
@@ -426,6 +433,8 @@ html.render #end { padding-top: 22px; padding-bottom: 26px; }
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>Directions</a>
         <button class="btn" id="share" type="button">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.8l7.4-4.4M8.3 13.2l7.4 4.4"/></svg>Share</button>
+        <button class="btn ghost replay only-bride" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>Replay</button>
       </div>
       <div class="row only-groom">
         <a class="btn" href="tel:+919542027701"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>95420 27701</a>
@@ -435,8 +444,9 @@ html.render #end { padding-top: 22px; padding-bottom: 26px; }
         <a class="btn" href="tel:+919848344581"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>98483 44581</a>
         <a class="btn" href="tel:+918074939430"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>80749 39430</a>
       </div>
-      <div class="row"><button class="btn ghost" id="replay" type="button">
+      <div class="row only-groom"><button class="btn ghost replay" id="replay" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>Replay</button></div>
+      <p class="compl only-bride">With best compliments from <span class="nw">Shri Pankaj Kumar &amp; Smt. Aarti Gujjar,</span> <span class="nw">Shri B. Mohan &amp; Smt. B. Anuradha,</span> <span class="nw">Shri K. Srinivas &amp; Smt. K. Hemamalini</span> <span class="nw">and all our near &amp; dear</span></p>
     </div>
     <div class="facts">
       <p><b>Reception &amp; Dinner</b> · Fri 18 Dec · 7 PM</p>
@@ -444,6 +454,7 @@ html.render #end { padding-top: 22px; padding-bottom: 26px; }
       <p><b>V.T.R. Grand A/C</b> · Agraharam, Eluru</p>
       <p class="only-groom">☎ 95420 27701 · 94630 31377</p>
       <p class="only-bride">☎ 98483 44581 · 80749 39430</p>
+      <p class="compl only-bride">With best compliments from <span class="nw">Shri Pankaj Kumar &amp; Smt. Aarti Gujjar,</span> <span class="nw">Shri B. Mohan &amp; Smt. B. Anuradha,</span> <span class="nw">Shri K. Srinivas &amp; Smt. K. Hemamalini</span> <span class="nw">and all our near &amp; dear</span></p>
     </div>
   </div>
 </div>
@@ -1270,7 +1281,7 @@ html.render #end { padding-top: 22px; padding-bottom: 26px; }
   /* end card */
   var full = $('#full');
   if (SIDE === 'bride') full.href = './index.html?side=bride';
-  $('#replay').addEventListener('click', function (e) { e.stopPropagation(); jump(0); });
+  $$('.replay').forEach(function (b) { b.addEventListener('click', function (e) { e.stopPropagation(); jump(0); }); });
   $('#share').addEventListener('click', function (e) {
     e.stopPropagation();
     var url = location.href.split('#')[0].replace(/([?&])t=[^&]*&?/, '$1').replace(/[?&]$/, '');
