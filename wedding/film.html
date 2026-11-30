@@ -219,6 +219,14 @@ html[data-side="bride"] #end .row:first-of-type { gap: 8px; }
 html[data-side="bride"] #end .row:first-of-type .btn { gap: 6px; padding-left: 6px; padding-right: 6px; }
 html[data-side="bride"] #end .row:first-of-type > * { flex: 1 1 auto; }
 @media (max-width: 339px) { html[data-side="bride"] #end .row:first-of-type .btn { font-size: 16px; } }
+/* bride side on short screens: a compact card, so the closing words and the harathi keep their room */
+@media (max-height: 700px) {
+  html[data-side="bride"]:not(.render) #end { padding-top: 12px; }
+  html[data-side="bride"] #end .live .row { margin-top: 8px; }
+  html[data-side="bride"] #end .live .btn { min-height: 42px; }
+  html[data-side="bride"] #end .live .btn.primary { min-height: 0; padding-top: 5px; padding-bottom: 5px; }
+  html[data-side="bride"] #end .live .compl { margin-top: 6px; font-size: 14px; line-height: 1.25; }
+}
 html.render #bars, html.render #snd, html.render #hint, html.render #taps { display: none !important; }
 html.render #end .live { display: none; }
 html.render #end .facts { display: block; }
@@ -1050,7 +1058,11 @@ html.render #end { padding-top: 22px; padding-bottom: 26px; }
 
   function scene8(t, amb) {
     var o = op(S.s8, r(t, 33650, 34350, 'sine'));
-    if (!o) return;
+    if (!o) {
+      // Replay or a step back from the end: the end card leaves with the scene
+      if (el.end._o) { op(el.end, 0); el.end.style.pointerEvents = 'none'; }
+      return;
+    }
     var p = G.p8, k = r(t, 33650, DUR, 'out2');
     var sc = 1.1 - k * .08;
     var focus = .27 + k * .06;

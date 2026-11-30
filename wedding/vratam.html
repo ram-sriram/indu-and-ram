@@ -2099,8 +2099,8 @@ window.EXTRA = {
       <p class="vd-await rv d2">Awaiting your gracious presence</p>
 
       <div class="vd-compl only-bride rv d3">
-        <p class="vd-compl-te te" lang="te"><span class="nw">గుజ్జర్ &amp; ఇజంతకర్ కుటుంబాలు ·</span> <span class="nw">శ్రీ పంకజ్ కుమార్ – శ్రీమతి ఆర్తి</span> <span class="nw">మరియు బంధుమిత్రుల అభినందనలతో…</span></p>
-        <p class="vd-compl-en">With best compliments from Shri&nbsp;Pankaj Kumar&nbsp;Gujjar &amp; Smt.&nbsp;Aarti&nbsp;Gujjar and all our near&nbsp;&amp;&nbsp;dear</p>
+        <p class="vd-compl-te te" lang="te"><span class="nw">గుజ్జర్ &amp; ఇజంతకర్ కుటుంబాలు ·</span> <span class="nw">శ్రీ పంకజ్ కుమార్ – శ్రీమతి ఆర్తి,</span> <span class="nw">శ్రీ బి. మోహన్ – శ్రీమతి బి. అనురాధ,</span> <span class="nw">శ్రీ కె. శ్రీనివాస్ – శ్రీమతి కె. హేమమాలిని</span> <span class="nw">మరియు బంధుమిత్రుల అభినందనలతో…</span></p>
+        <p class="vd-compl-en">With best compliments from <span class="nw">Shri Pankaj Kumar Gujjar &amp; Smt. Aarti Gujjar,</span> <span class="nw">Shri B. Mohan &amp; Smt. B. Anuradha,</span> <span class="nw">Shri K. Srinivas &amp; Smt. K. Hemamalini</span> <span class="nw">and all our near &amp; dear</span></p>
       </div>
 
       <p class="vd-families rv d3"><span class="only-groom">Sriram &amp; Gujjar Families</span><span class="only-bride">Gujjar &amp; Sriram Families</span></p>
@@ -2329,6 +2329,10 @@ html.js #vedika:not(.in) .vd-aarti { opacity: 0; transform: translateY(26px) sca
 #vedika .vd-compl { margin: 10px calc(50% - min(50vw, 300px)) 0; padding: 0 10px; }
 #vedika .vd-compl-te { font-size: 16px; line-height: 1.6; color: var(--kumkum-deep); text-wrap: balance; }
 #vedika .vd-compl-en { margin-top: 2px; font-style: italic; font-size: 16px; line-height: 1.45; color: var(--ink); text-wrap: balance; }
+@media (max-width: 600px) {   /* phones: one family or couple per line */
+  #vedika .vd-compl-te { max-width: 340px; margin-left: auto; margin-right: auto; }
+  #vedika .vd-compl-en { max-width: 336px; margin-left: auto; margin-right: auto; }
+}
 #vedika .vd-families { margin-top: 10px; font-family: var(--f-display); font-size: clamp(23px, 6.4vw, 28px); line-height: 1.2; color: var(--ink); }
 #vedika .vd-share { margin-top: 12px; min-width: 240px; min-height: 48px; font-size: 16px; border-color: #8E0B16;
   background: linear-gradient(180deg, #CC2230 0%, var(--kumkum) 55%, #8E0B16 100%);
